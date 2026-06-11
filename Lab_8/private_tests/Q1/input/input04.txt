@@ -1,0 +1,7 @@
+int
+2
+0 0
+3
+insert 15
+delete 15
+search 15

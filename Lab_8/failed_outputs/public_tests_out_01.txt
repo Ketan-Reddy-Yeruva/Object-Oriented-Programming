@@ -1,0 +1,13 @@
+Inserted
+Inserted
+Inserted
+Inserted
+Inserted
+Inserted
+Deleted
+Deleted
+Not Found
+Found
+Not Found
+Level 2: 0.5 
+Level 1: -1.5 0.5 2.5 4.5 

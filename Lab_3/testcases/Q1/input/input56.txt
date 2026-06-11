@@ -1,0 +1,6 @@
+double
+add 1.1
+add 2.2
+remove
+add 3.3
+print

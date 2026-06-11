@@ -1,0 +1,18 @@
+float
+2
+0 0 0 0 0 0
+14
+insert 1.1
+insert 2.2
+insert 3.3
+insert 4.4
+insert 5.5
+insert 6.6
+delete 1.1
+delete 6.6
+delete 2.2
+delete 5.5
+search 1.1
+search 3.3
+search 6.6
+print

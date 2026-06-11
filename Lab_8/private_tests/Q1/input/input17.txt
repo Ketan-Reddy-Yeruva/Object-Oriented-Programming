@@ -1,0 +1,12 @@
+int
+2
+0 0 0 0 0
+8
+insert -10
+insert -30
+insert -20
+insert 0
+insert 10
+search -20
+search -99
+print

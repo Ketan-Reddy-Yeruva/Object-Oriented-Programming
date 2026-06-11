@@ -1,0 +1,4 @@
+Fund_A 19000
+Fund_B 11000
+Fund_C 9000
+Fund_D 0

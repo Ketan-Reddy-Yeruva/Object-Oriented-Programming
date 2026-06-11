@@ -1,0 +1,5 @@
+Meeting 80 -> Room 1 [0,5]
+Meeting 82 -> Room 1 [6,13]
+Meeting 81 -> Room 2 [3,9]
+Meeting 83 -> Room 2 [9,17]
+Meeting 84 -> Room 3 [12,21]

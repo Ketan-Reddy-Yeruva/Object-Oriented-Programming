@@ -1,0 +1,10 @@
+Log for CS24B063 - Question Q1
+1. Compiling CS24B063/Q1.cpp...
+Compilation: SUCCESS
+2. Running test cases...
+input01: PASSED
+input08: PASSED
+input16: PASSED
+input24: PASSED
+input32: PASSED
+input40: FAILED (Wrong Answer)

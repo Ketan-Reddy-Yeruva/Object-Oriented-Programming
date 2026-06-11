@@ -1,0 +1,4 @@
+int
+add 10
+add 20
+capacity

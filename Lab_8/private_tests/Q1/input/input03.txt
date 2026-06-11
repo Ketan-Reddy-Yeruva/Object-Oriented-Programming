@@ -1,0 +1,9 @@
+int
+2
+0 0
+5
+insert 5
+search 5
+search 99
+delete 5
+search 5

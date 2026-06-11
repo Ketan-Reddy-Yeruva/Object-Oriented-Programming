@@ -1,0 +1,5 @@
+int
+add 30
+add 10
+add 20
+print

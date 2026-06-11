@@ -1,0 +1,7 @@
+float
+2
+0 0
+3
+insert 1.000000
+insert 1.0000001
+search 1.0

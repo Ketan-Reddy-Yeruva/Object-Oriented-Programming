@@ -1,0 +1,8 @@
+global
+int
+3
+30 10 20
+3
+sort
+binarySearch 10
+linearSearch 30

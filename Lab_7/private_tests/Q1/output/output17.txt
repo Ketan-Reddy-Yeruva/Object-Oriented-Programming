@@ -1,0 +1,6 @@
+Meeting 170 -> Room 1 [0,5]
+Meeting 172 -> Room 1 [6,13]
+Meeting 175 -> Room 1 [15,25]
+Meeting 171 -> Room 2 [3,9]
+Meeting 173 -> Room 2 [9,17]
+Meeting 174 -> Room 3 [12,21]

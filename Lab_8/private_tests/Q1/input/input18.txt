@@ -1,0 +1,9 @@
+int
+4
+1 0 0 1 1 0 0
+5
+insert 5
+insert 10
+insert 15
+insert 20
+print

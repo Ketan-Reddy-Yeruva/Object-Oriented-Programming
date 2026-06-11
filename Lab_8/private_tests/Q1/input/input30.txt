@@ -1,0 +1,14 @@
+int
+3
+1 0 0 1 0 0 0
+10
+insert 50
+insert 25
+insert 75
+search 25
+delete 25
+search 25
+insert 25
+insert 60
+delete 75
+print

@@ -1,0 +1,8 @@
+int
+1
+0
+4
+insert 42
+search 42
+delete 42
+search 42

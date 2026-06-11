@@ -1,0 +1,8 @@
+Meeting 110 -> Room 1 [0,5]
+Meeting 112 -> Room 1 [6,13]
+Meeting 115 -> Room 1 [15,25]
+Meeting 111 -> Room 2 [3,9]
+Meeting 113 -> Room 2 [9,17]
+Meeting 116 -> Room 2 [18,29]
+Meeting 114 -> Room 3 [12,21]
+Meeting 117 -> Room 3 [21,33]

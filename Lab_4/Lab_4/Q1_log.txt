@@ -1,0 +1,14 @@
+Log for CS24B063 - Question Q1
+1. Compiling CS24B063/Q1.cpp...
+Compilation: SUCCESS
+2. Running test cases...
+input00: FAILED (Wrong Answer)
+input05: PASSED
+input10: FAILED (Wrong Answer)
+input15: FAILED (Runtime Error - Exit Code: 139)
+input20: FAILED (Wrong Answer)
+input25: FAILED (Wrong Answer)
+input30: FAILED (Runtime Error - Exit Code: 139)
+input35: FAILED (Runtime Error - Exit Code: 139)
+input40: FAILED (Wrong Answer)
+input45: FAILED (Runtime Error - Exit Code: 139)

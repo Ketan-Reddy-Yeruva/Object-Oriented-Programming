@@ -1,0 +1,7 @@
+Meeting 100 -> Room 1 [0,5]
+Meeting 102 -> Room 1 [6,13]
+Meeting 105 -> Room 1 [15,25]
+Meeting 101 -> Room 2 [3,9]
+Meeting 103 -> Room 2 [9,17]
+Meeting 106 -> Room 2 [18,29]
+Meeting 104 -> Room 3 [12,21]

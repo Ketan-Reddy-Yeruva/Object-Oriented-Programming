@@ -1,0 +1,6 @@
+global
+int
+5
+10 20 30 40 50
+1
+linearSearch 99

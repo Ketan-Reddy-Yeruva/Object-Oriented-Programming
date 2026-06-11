@@ -1,0 +1,6 @@
+int
+add 100
+add 200
+remove
+remove
+size

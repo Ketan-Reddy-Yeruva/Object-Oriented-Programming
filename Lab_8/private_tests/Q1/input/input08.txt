@@ -1,0 +1,10 @@
+int
+3
+0 0 0 0 0
+6
+insert 50
+insert 10
+insert 40
+insert 20
+insert 30
+print

@@ -1,0 +1,4 @@
+BOB 3
+IOB 3
+PNB 4
+SBIN 4

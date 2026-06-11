@@ -1,0 +1,5 @@
+Meeting 1 -> Room 1 [0,5]
+Meeting 3 -> Room 1 [6,13]
+Meeting 2 -> Room 2 [3,9]
+Meeting 4 -> Room 2 [9,17]
+Meeting 5 -> Room 3 [12,21]

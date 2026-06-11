@@ -1,0 +1,5 @@
+P3
+trades16.csv
+BUY Amit TCS 200 3200.00
+SELL Ravi TCS 80 3100.00
+SELL Sita TCS 50 3150.00

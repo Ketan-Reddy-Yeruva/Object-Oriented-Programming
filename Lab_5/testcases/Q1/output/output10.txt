@@ -1,0 +1,4 @@
+Alice 180
+Bob 200
+Charlie 75
+Dave 0

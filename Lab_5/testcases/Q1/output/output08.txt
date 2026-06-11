@@ -1,0 +1,4 @@
+HCL 2
+INFY 3
+TCS 3
+WIPRO 2

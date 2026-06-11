@@ -1,0 +1,4 @@
+Ticker,Seller,Buyer,Qty,Price,Time
+AAPL,Bob,Alice,30,150.00,0
+MSFT,Dave,Charlie,100,305.00,1
+AAPL,Eve,Alice,20,152.00,2

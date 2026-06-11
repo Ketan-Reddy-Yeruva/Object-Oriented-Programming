@@ -1,0 +1,9 @@
+float
+2
+0 0 0 0
+5
+insert -1.5
+insert -3.5
+insert 0.0
+insert 2.5
+print

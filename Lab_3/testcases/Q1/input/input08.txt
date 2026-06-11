@@ -1,0 +1,6 @@
+global
+double
+3
+1.5 2.5 3.5
+1
+binarySearch 1.0

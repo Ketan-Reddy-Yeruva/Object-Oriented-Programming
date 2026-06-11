@@ -1,0 +1,6 @@
+Meeting 90 -> Room 1 [0,5]
+Meeting 92 -> Room 1 [6,13]
+Meeting 95 -> Room 1 [15,25]
+Meeting 91 -> Room 2 [3,9]
+Meeting 93 -> Room 2 [9,17]
+Meeting 94 -> Room 3 [12,21]
